@@ -1,0 +1,1 @@
+https://raw.githubusercontent.com/HorseFascinate/BenchTasksCollv3/main/tasks/examples/example-task/docs/task.md
